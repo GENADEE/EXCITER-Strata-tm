@@ -1,0 +1,78 @@
+link.exe -> C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe
+cwd: K:\Strata_work_dirs\Exciter-Strata
+run: cargo xtask bundle excstrata --release --offline
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target\debug\xtask.exe bundle excstrata --release --offline`
+warning: unused import: `unsafe_clap_call`
+  --> vendor\nih-plug\src\wrapper\clap\util.rs:59:16
+   |
+59 | pub(crate) use unsafe_clap_call;
+   |                ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: trailing semicolon in macro used in expression position
+  --> vendor\nih-plug\src\wrapper\vst3\view.rs:52:1
+   |
+52 | #[VST3(implements(IPlugView, IPlugViewContentScaleSupport))]
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+   = note: this warning originates in the macro `vst3_com::vtable` which comes from the expansion of the attribute macro `VST3` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> vendor\nih-plug\src\wrapper\vst3\view.rs:52:1
+   |
+52 | #[VST3(implements(IPlugView, IPlugViewContentScaleSupport))]
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: this warning originates in the macro `vst3_com::vtable` which comes from the expansion of the attribute macro `VST3` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> vendor\nih-plug\src\wrapper\vst3\wrapper.rs:41:1
+   |
+41 | / #[VST3(implements(
+42 | |     IComponent,
+43 | |     IEditController,
+44 | |     IAudioProcessor,
+...  |
+48 | |     IUnitInfo
+49 | | ))]
+   | |___^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: this warning originates in the macro `vst3_com::vtable` which comes from the expansion of the attribute macro `VST3` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `nih_plug` (lib) generated 10 warnings (6 duplicates) (run `cargo fix --lib -p nih_plug` to apply 1 suggestion)
+   Compiling excstrata v0.1.0 (K:\Strata_work_dirs\Exciter-Strata\excstrata)
+warning: trailing semicolon in macro used in expression position
+   --> excstrata\src\plugin.rs:209:1
+    |
+209 | nih_export_vst3!(ExcStrata);
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `vst3_com::vtable` which comes from the expansion of the macro `nih_export_vst3` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> excstrata\src\plugin.rs:209:1
+    |
+209 | nih_export_vst3!(ExcStrata);
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `vst3_com::vtable` which comes from the expansion of the macro `nih_export_vst3` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `excstrata` (lib) generated 3 warnings (1 duplicate)
+    Finished `release` profile [optimized] target(s) in 3.32s
+
+Created a CLAP bundle at 'K:\Strata_work_dirs\Exciter-Strata\target\bundled\Exciter-Strata.clap'
+Created a VST3 bundle at 'K:\Strata_work_dirs\Exciter-Strata\target\bundled\Exciter-Strata.vst3'

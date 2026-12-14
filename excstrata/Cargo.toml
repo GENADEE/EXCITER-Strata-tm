@@ -1,0 +1,28 @@
+[package]
+name = "excstrata"
+description = "Exciter-Strata: closed-loop HF exciter (VST3/CLAP)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+# `cdylib` — сам плагин; `lib` нужен, чтобы юнит-тесты могли слинковаться без хоста.
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+excstrata-dsp = { path = "../excstrata-dsp" }
+nih_plug = { path = "../vendor/nih-plug", features = ["assert_process_allocs"] }
+# Путь к редактору с индикаторами (открытая точка №6 в `HANDOFF.md`): в `MB-Limiter-Strata` этот же crate
+# уже собирается офлайн, поэтому зависимость была добавлена заранее и проверена `cargo check`'ом.
+nih_plug_egui = { path = "../vendor/nih-plug/nih_plug_egui" }
+
+[[bin]]
+# Отдельный исполняемый файл: то же самое окно без хоста. Нужен, чтобы интерфейс можно было открыть,
+# снять экран и померить по пикселям — в VST3-хост ради скриншота каждый раз не влезешь.
+name = "excstrata-standalone"
+path = "src/main.rs"
+required-features = ["standalone"]
+
+[features]
+standalone = ["nih_plug/standalone"]

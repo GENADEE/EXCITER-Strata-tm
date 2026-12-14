@@ -1,0 +1,1 @@
+K:\Strata_work_dirs\Exciter-Strata\target\debug\xtask.exe: K:\Strata_work_dirs\Exciter-Strata\vendor\nih-plug\nih_plug_xtask\src\lib.rs K:\Strata_work_dirs\Exciter-Strata\vendor\nih-plug\nih_plug_xtask\src\symbols.rs K:\Strata_work_dirs\Exciter-Strata\vendor\nih-plug\nih_plug_xtask\src\util.rs K:\Strata_work_dirs\Exciter-Strata\xtask\src\main.rs

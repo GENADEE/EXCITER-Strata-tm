@@ -1,0 +1,10 @@
+link.exe -> C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe
+cwd: K:\Strata_work_dirs\Exciter-Strata
+run: cargo xtask bundle vst3 --release --offline
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running `target\debug\xtask.exe bundle vst3 --release --offline`
+error: package ID specification `vst3` did not match any packages
+
+help: a package with a similar name exists: `atty`
+Error: Could not build vst3
+error: process didn't exit successfully: `target\debug\xtask.exe bundle vst3 --release --offline` (exit code: 1)

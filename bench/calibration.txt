@@ -1,0 +1,15 @@
+# Калибровка уставки «Air target»: label<TAB>исходный файл<TAB>raw-срез
+# Срезы делает bench\make_slices.ps1: 60 с, начиная с 35% длины трека, стерео 48 кГц f32le.
+# Стильные группы — те же, что в исследовании спектров (ai-music-studio\style_study).
+POP-DOJA	D:\__LOW_END__REFS_MUSIC__\Doja Cat - I Don't Do Drugs (Y2K Remix).mp3	cal01.raw
+POP-KENYA	D:\__LOW_END__REFS_MUSIC__\Kenya Grace - Paris.mp3	cal02.raw
+ROCK-01	D:\KEDICH\Мастеринг РОК\1.Heavy Blues & Southern Roc НАРЕЗАТЬ НА МР3 треки БЕЗ СПИСКА\ORIGINAL\01 SONG.wav	cal03.raw
+ROCK-14	D:\KEDICH\Мастеринг РОК\1.Heavy Blues & Southern Roc НАРЕЗАТЬ НА МР3 треки БЕЗ СПИСКА\ORIGINAL\14 SONG.wav	cal04.raw
+HIP-HOP-ALENA	D:\_BARSKY_\Alena_MIX_06.wav	cal05.raw
+HIP-HOP-MIX2	D:\_BARSKY_\Audio\M I X  2.wav	cal06.raw
+FOLK-DOBRY	D:\FOLK PROJECT\Добры вечар - Святы вечар final mix.wav	cal07.raw
+CHILD-MALINOVKA	D:\SPAMASH\OLD_2026\01 МАЛИНОВКА\МАЛИНОВКА final.wav	cal08.raw
+CLASSIC-EDITION	D:\IGOR EPIC CLASSIC\EPIC CLASSIC\Audio\NEW EDITION.wav	cal09.raw
+TV-ZVEZDNY	D:\O N T\ARHIVES  OLD\ARCHIVES\STAR TREK\MASTERS_JINGLES\LIB\ЗВЕЗДНЫЙ ПУТЬ MASTER.wav	cal10.raw
+ESTRADA-SKAZHI	D:\AGARVAL\17 CC CATCH\ReaperProject\Скажи - Никогда\MASTER\Скажи - Никогда.wav	cal11.raw
+OURS-KAB	K:\Strata_work_dirs\eq-lab\out\42de094700\orig.wav	cal12.raw

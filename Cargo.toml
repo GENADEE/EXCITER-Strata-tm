@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["excstrata-dsp", "excstrata", "xtask"]
+# vendor/nih-plug — своя копия той же библиотеки, что у MB-Limiter-Strata: сборка не зависит от сети.
+exclude = ["vendor"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Strata"]
+license = "MIT"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4

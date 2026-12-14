@@ -1,0 +1,9 @@
+[package]
+name = "excstrata-dsp"
+description = "Closed-loop (AVR-style) HF exciter DSP core, no plugin framework dependency"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]

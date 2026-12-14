@@ -1,0 +1,10 @@
+[package]
+name = "xtask"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+# Локальная копия nih-plug (vendor/nih-plug) — та же, что у плагина: сборка бандла не зависит от сети
+# и от движения master-а upstream.
+nih_plug_xtask = { path = "../vendor/nih-plug/nih_plug_xtask" }

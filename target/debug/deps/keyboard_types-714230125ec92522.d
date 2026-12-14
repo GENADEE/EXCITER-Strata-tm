@@ -1,0 +1,10 @@
+K:\Strata_work_dirs\Exciter-Strata\target\debug\deps\keyboard_types-714230125ec92522.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\code.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\key.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\location.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\modifiers.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\shortcuts.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\debug\deps\libkeyboard_types-714230125ec92522.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\code.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\key.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\location.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\modifiers.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\shortcuts.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\code.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\key.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\location.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\modifiers.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keyboard-types-0.6.2\src\shortcuts.rs:

@@ -1,0 +1,12 @@
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\egui_baseview-a542ae8ffbb5dd3f.d: C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\lib.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\translate.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\window.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\libegui_baseview-a542ae8ffbb5dd3f.rlib: C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\lib.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\translate.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\window.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\libegui_baseview-a542ae8ffbb5dd3f.rmeta: C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\lib.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl\renderer.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\translate.rs C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\window.rs
+
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\lib.rs:
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer.rs:
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl.rs:
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\renderer\opengl\renderer.rs:
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\translate.rs:
+C:\Users\Admin\.cargo\git\checkouts\egui-baseview-fde77becaa39f49a\ec70c3f\src\window.rs:

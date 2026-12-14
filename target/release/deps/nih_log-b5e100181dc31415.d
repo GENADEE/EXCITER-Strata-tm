@@ -1,0 +1,11 @@
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\nih_log-b5e100181dc31415.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\builder.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\logger.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target\windbg.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\libnih_log-b5e100181dc31415.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\builder.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\logger.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target\windbg.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\release\deps\libnih_log-b5e100181dc31415.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\builder.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\logger.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target\windbg.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\builder.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\logger.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\nih_log-0.3.1\src\target\windbg.rs:

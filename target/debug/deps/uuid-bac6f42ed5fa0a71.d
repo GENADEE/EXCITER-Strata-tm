@@ -1,0 +1,13 @@
+K:\Strata_work_dirs\Exciter-Strata\target\debug\deps\uuid-bac6f42ed5fa0a71.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\prelude.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\adapter\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\v4.rs
+
+K:\Strata_work_dirs\Exciter-Strata\target\debug\deps\libuuid-bac6f42ed5fa0a71.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\prelude.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\adapter\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\v4.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\mod.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\builder\error.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\error.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\mod.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\parser\error.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\prelude.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\adapter\mod.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uuid-0.8.2\src\v4.rs:

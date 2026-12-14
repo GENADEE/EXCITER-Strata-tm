@@ -1,0 +1,4 @@
+# Конфигурация бандлера для `cargo xtask bundle excstrata --release`.
+# NOTE: ключ должен совпадать с именем пакета, как он передаётся в командной строке.
+[excstrata]
+name = "Exciter-Strata"
